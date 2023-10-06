@@ -1,2 +1,6 @@
 [1. Analyseren 🔍](https://github.com/Stefan-Espant/hallo-strandeiland/wiki/1.-Analyseren-%F0%9F%94%8D)
+[]()
+[]()
+[]()
+[]()
 
