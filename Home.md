@@ -1,6 +1,6 @@
 [1. Analyseren 🔍](https://github.com/Stefan-Espant/hallo-strandeiland/wiki/1.-Analyseren-%F0%9F%94%8D)
 
-[2. Ontwerpen 🎨]()
+[2. Ontwerpen 🎨](https://github.com/Stefan-Espant/hallo-strandeiland/wiki/2.-Ontwerpen-%F0%9F%8E%A8)
 
 [3. Bouwen 🏗]()
 
