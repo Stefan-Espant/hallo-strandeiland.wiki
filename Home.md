@@ -6,5 +6,5 @@
 
 [4. Integreren ⚙️](https://github.com/Stefan-Espant/hallo-strandeiland/wiki/4.-Integreren-%E2%9A%99%EF%B8%8F)
 
-[5. Testen 📲]()
+[5. Testen 📲](https://github.com/Stefan-Espant/hallo-strandeiland/wiki/5.-Testen-%F0%9F%93%B2)
 
